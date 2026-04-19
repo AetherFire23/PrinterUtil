@@ -5,13 +5,13 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfApp1"
         mc:Ignorable="d"
-        Title="MainWindow" Height="519" Width="488">
+        Title="MainWindow" Height="562" Width="680">
     <Grid Margin="0,0,10,11">
-        <TextBox Name="myTxtBox" TextWrapping="Wrap"  VerticalAlignment="Top" Height="20" Margin="10,33,1424,0" TextChanged="TextBox_TextChanged" RenderTransformOrigin="0.5,0.5">
+        <TextBox Name="myTxtBox" TextWrapping="Wrap"  VerticalAlignment="Top" Height="20" Margin="10,33,494,0" TextChanged="TextBox_TextChanged" RenderTransformOrigin="0.5,0.5">
         </TextBox>
         <Button Click="ClearClick" Content="Clear" HorizontalAlignment="Left" Margin="10,8,0,0" VerticalAlignment="Top" Width="138" />
 
-        <ListBox Name="printersListView" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="9,55,316,13" RenderTransformOrigin="0.5,0.5" SelectionChanged="printersListView_SelectionChanged">
+        <ListBox Name="printersListView" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="9,56,495,12" RenderTransformOrigin="0.5,0.5" SelectionChanged="printersListView_SelectionChanged">
             <ListBox.RenderTransform>
                 <TransformGroup>
                     <ScaleTransform/>
@@ -21,7 +21,7 @@
                 </TransformGroup>
             </ListBox.RenderTransform>
         </ListBox>
-        <Label Name="PrinterNameLabel" d:Content="PrinterNameLabel" HorizontalAlignment="Left" Margin="181,64,0,0" VerticalAlignment="Top" Height="42" Width="437" FontSize="20"/>
+        <Label Name="PrinterNameLabel" d:Content="PrinterNameLabel" HorizontalAlignment="Left" Margin="181,43,0,0" VerticalAlignment="Top" Height="42" Width="437" FontSize="20"/>
         <Button Name="ButtonSimple" Content="Send simple print job" HorizontalAlignment="Left" Margin="313,106,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.48,0.603" Width="128" Click="PrinterButton_Click"/>
         <Button Name="ButtonComplex" Content="Send complex print job" HorizontalAlignment="Left" Margin="181,106,0,0" VerticalAlignment="Top" Click="PrinterComplexButton_Click"/>
         <Label  Content="Printer status label" HorizontalAlignment="Left" Margin="181,144,0,0" VerticalAlignment="Top" Width="127"/>

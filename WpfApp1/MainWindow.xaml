@@ -1,0 +1,36 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="519" Width="488">
+    <Grid Margin="0,0,10,11">
+        <TextBox Name="myTxtBox" TextWrapping="Wrap"  VerticalAlignment="Top" Height="20" Margin="10,33,1424,0" TextChanged="TextBox_TextChanged" RenderTransformOrigin="0.5,0.5">
+        </TextBox>
+        <Button Click="ClearClick" Content="Clear" HorizontalAlignment="Left" Margin="10,8,0,0" VerticalAlignment="Top" Width="138" />
+
+        <ListBox Name="printersListView" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="9,55,316,13" RenderTransformOrigin="0.5,0.5" SelectionChanged="printersListView_SelectionChanged">
+            <ListBox.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleY="-0.582"/>
+                    <RotateTransform/>
+                    <TranslateTransform Y="-0.99"/>
+                </TransformGroup>
+            </ListBox.RenderTransform>
+        </ListBox>
+        <Label Name="PrinterNameLabel" d:Content="PrinterNameLabel" HorizontalAlignment="Left" Margin="181,64,0,0" VerticalAlignment="Top" Height="42" Width="437" FontSize="20"/>
+        <Button Name="ButtonSimple" Content="Send simple print job" HorizontalAlignment="Left" Margin="313,106,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.48,0.603" Width="128" Click="PrinterButton_Click"/>
+        <Button Name="ButtonComplex" Content="Send complex print job" HorizontalAlignment="Left" Margin="181,106,0,0" VerticalAlignment="Top" Click="PrinterComplexButton_Click"/>
+        <Label  Content="Printer status label" HorizontalAlignment="Left" Margin="181,144,0,0" VerticalAlignment="Top" Width="127"/>
+        <Label  Content="DetectedErrorState" HorizontalAlignment="Left" Margin="181,175,0,0" VerticalAlignment="Top" Width="138"/>
+        <Label  Content="ExtendedPrinterStatus" HorizontalAlignment="Left" Margin="181,206,0,0" VerticalAlignment="Top" Width="447"/>
+        <Label  Content="ErrorDescription" HorizontalAlignment="Left" Margin="181,250,0,0" VerticalAlignment="Top" Width="447"/>
+        <Label Name="PrinterStatusLabel" Content="Printer status label" HorizontalAlignment="Left" Margin="321,144,0,0" VerticalAlignment="Top" Width="229"/>
+        <Label Name="DetectedErrorState" Content="DetectedErrorState" HorizontalAlignment="Left" Margin="321,183,0,0" VerticalAlignment="Top" Width="138"/>
+        <Label Name="ExtendedPrinterStatus" Content="ExtendedPrinterStatus" HorizontalAlignment="Left" Margin="321,219,0,0" VerticalAlignment="Top" Width="212"/>
+        <Label Name="ErrorDescription" Content="ErrorDescription" HorizontalAlignment="Left" Margin="321,250,0,0" VerticalAlignment="Top" Width="229"/>
+    </Grid>
+</Window>
